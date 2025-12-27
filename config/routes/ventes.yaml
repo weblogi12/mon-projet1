@@ -1,0 +1,55 @@
+api_ventes_index:
+    path: /api/ventes
+    controller: App\Controller\Api\VenteController::index
+    methods: GET
+
+api_ventes_create:
+    path: /api/ventes
+    controller: App\Controller\Api\VenteController::create
+    methods: POST
+
+api_ventes_show:
+    path: /api/ventes/{id}
+    controller: App\Controller\Api\VenteController::show
+    methods: GET
+
+api_ventes_update:
+    path: /api/ventes/{id}
+    controller: App\Controller\Api\VenteController::update
+    methods: [PUT, PATCH]
+
+api_ventes_delete:
+    path: /api/ventes/{id}
+    controller: App\Controller\Api\VenteController::delete
+    methods: DELETE
+
+api_ventes_jour:
+    path: /api/ventes/jour
+    controller: App\Controller\Api\VenteController::findVentesJour
+    methods: GET
+
+api_ventes_stats:
+    path: /api/ventes/stats
+    controller: App\Controller\Api\VenteController::stats
+    methods: GET
+
+api_ventes_interface_init:
+    path: /api/ventes/interface/init
+    controller: App\Controller\Api\VenteController::getInterfaceInit
+    methods: GET
+
+api_ventes_interface_stats:
+    path: /api/ventes/interface/stats
+    controller: App\Controller\Api\VenteController::getInterfaceStats
+    methods: GET
+
+api_ventes_interface_recent:
+    path: /api/ventes/interface/recent
+    controller: App\Controller\Api\VenteController::getRecentForInterface
+    methods: GET
+
+api_ventes_interface_actions:
+    path: /api/ventes/interface/actions
+    controller: App\Controller\Api\VenteController::getInterfaceActions
+    methods: GET
+

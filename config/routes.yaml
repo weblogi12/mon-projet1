@@ -1,0 +1,106 @@
+app_home:
+    path: /
+    controller: 'App\Controller\HomeController::index'
+test_db_databases:
+    path: /test/db/databases
+    controller: App\Controller\TestDBController::databases
+test_db_tables:
+    path: /test/db/tables
+    controller: App\Controller\TestDBController::tables
+
+api_dashboard_stats:
+    path: /api/dashboard/stats
+    controller: App\Controller\Api\DashboardController::getStats
+    methods: GET
+
+api_dashboard_recent_clients:
+    path: /api/dashboard/recent/clients
+    controller: App\Controller\Api\DashboardController::getRecentClients
+    methods: GET
+
+api_dashboard_stats_clients:
+    path: /api/dashboard/stats/clients
+    controller: App\Controller\Api\DashboardController::getClientStats
+    methods: GET
+
+api_clients_index:
+    path: /api/clients
+    controller: App\Controller\Api\ClientController::index
+    methods: GET
+
+api_clients_show:
+    path: /api/clients/{id}
+    controller: App\Controller\Api\ClientController::show
+    methods: GET
+
+api_clients_create:
+    path: /api/clients
+    controller: App\Controller\Api\ClientController::create
+    methods: POST
+
+api_dashboard_products:
+    path: /api/dashboard/products
+    controller: App\Controller\Api\DashboardController::getProductStats
+    methods: GET
+
+api_dashboard_products_stats:
+    path: /api/dashboard/products/stats
+    controller: App\Controller\Api\DashboardController::getProductStats
+    methods: GET
+
+api_dashboard_products_stock_alerte:
+    path: /api/dashboard/products/stock/alerte
+    controller: App\Controller\Api\DashboardController::getProductsStockAlerte
+    methods: GET
+# Cette configuration charge automatiquement TOUS les contrôleurs dans Api/
+# Y compris ClientController, DashboardController, ProductController, etc.
+#api_controllers:
+   # resource:
+      #  path: ../src/Controller/Api/
+       # namespace: App\Controller\Api
+   # type: attribute
+    #prefix: /api
+
+# Routes explicites pour les produits (assurer la compatibilité avec le JS)
+api_products_index:
+    path: /api/products
+    controller: App\Controller\Api\ProductController::index
+    methods: GET
+
+api_products_stats:
+    path: /api/products/stats
+    controller: App\Controller\Api\ProductController::stats
+    methods: GET
+
+api_products_stock_alerte:
+    path: /api/products/stock/alerte
+    controller: App\Controller\Api\ProductController::stockAlerte
+    methods: GET
+
+api_products_stock_rupture:
+    path: /api/products/stock/rupture
+    controller: App\Controller\Api\ProductController::ruptureStock
+    methods: GET
+
+api_products_search:
+    path: /api/products/search
+    controller: App\Controller\Api\ProductController::search
+    methods: GET
+    # routes pour les factures
+api_factures_payer:
+     path: /api/factures/{id}/payer
+     controller: App\Controller\Api\FactureController::payer
+     methods: POST
+api_factures_show:
+    path: /api/factures/{id}
+    controller: App\Controller\Api\FactureController::show
+    methods: GET
+api_factures_index:
+    path: /api/factures
+    controller: App\Controller\Api\FactureController::index
+    methods: GET
+api_factures_create:
+    path: /api/factures
+    controller: App\Controller\Api\FactureController::create
+    methods: POST
+
